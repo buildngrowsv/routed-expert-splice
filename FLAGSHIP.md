@@ -1,5 +1,7 @@
 # Can a recipient model compute with a donor’s value?
 
+[Consolidated benchmark, methods and evidence](flagship/README.md)
+
 ## Stored facts transferred to a frozen 7B model
 
 The best rank-256 map let frozen Qwen2.5-7B answer **11,604 of 20,000 direct questions (58.02%)** about people the map never saw during fitting. The 0.5B donor had learned randomly assigned facts about those people. Feeding a different person’s state through the same map reduced direct accuracy to the reported 3.75%, near the 3.73% chance level. Both models stayed frozen while the map trained.
